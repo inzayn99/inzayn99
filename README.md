@@ -35,13 +35,6 @@
 <br clear="left" />
 <br />
 
-<details>
-  <summary>GitHub Stats</summary>
-  <br />
-  <img alt="ZAYN's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=inzayn99&show_icons=true&count_private=true&theme=transparent" />
-  <img alt="ZAYN's GitHub Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inzayn99&layout=compact&theme=transparent" />
-</details>
-
 [website]: https://arbaazkhan.com.np/
 [portfolio]: https://arbaazkhan.com.np/
 [instagram]: https://www.instagram.com/inzayn9/
