@@ -1,4 +1,4 @@
-###  Hey there! 👋 ![Profile views](https://komarev.com/ghpvc/?username=inzayn99&color=blueviolet&style=flat)
+###  Hey there! 👋 
 <img align="right" alt="GIF" src="github-bot.gif" width="460" height="300"/>
 <strong>🕸️ I BUILD THING FOR THE WEB I'M WEBER </strong>
 
